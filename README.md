@@ -11,7 +11,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861741.svg)](https://doi.org/10.5281/zenodo.24861741)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5836--2631-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0009-0005-5836-2631)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Nadeem_Badr-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.com/citations?user=syoapysAAAAJ)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nadeem--ai-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nadeem-ai)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-nadeemm-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/nadeemm) [![LinkedIn](https://img.shields.io/badge/LinkedIn-nadeem--ai-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nadeem-ai)
 [![YouTube](https://img.shields.io/badge/YouTube-%40NadeemMBadr-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@NadeemMBadr)
 [![Mostaql](https://img.shields.io/badge/Mostaql-Pro-1E88E5?style=flat-square)](https://mostaql.com/u/Nadeem_Badr)
 [![Google Play](https://img.shields.io/badge/Google_Play-SmartDocs_AI-34A853?style=flat-square&logo=google-play)](https://play.google.com/store/apps/details?id=com.docuai.smartdocs)
