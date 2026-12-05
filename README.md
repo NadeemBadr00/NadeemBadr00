@@ -8,6 +8,7 @@
 
 [Official Entity Home & Verified Biography](https://nadeembadr.com/about/) · [Interactive Living Portfolio](https://nadeembadr.com/) · [NBrain Live Hub](https://nbra.in) · [Official CV (PDF)](https://nadeembadr.com/assets/downloads/Nadeem_Badr_CV.pdf)
 
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Nadeem_Badr-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.com/citations?user=syoapysAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nadeem--ai-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nadeem-ai)
 [![YouTube](https://img.shields.io/badge/YouTube-%40NadeemMBadr-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@NadeemMBadr)
 [![Mostaql](https://img.shields.io/badge/Mostaql-Pro-1E88E5?style=flat-square)](https://mostaql.com/u/Nadeem_Badr)
@@ -50,6 +51,8 @@ He has engineered and shipped **35+ live production systems** spanning Clinical 
 - **Official Entity Home:** [https://nadeembadr.com/about/](https://nadeembadr.com/about/)
 - **Interactive Portfolio:** [https://nadeembadr.com/](https://nadeembadr.com/)
 - **NBrain Live Platform:** [https://nbra.in](https://nbra.in)
+- **Google Scholar:** [https://scholar.google.com/citations?user=syoapysAAAAJ](https://scholar.google.com/citations?user=syoapysAAAAJ)
+- **Nabd Masr Preprint Repo (CITATION.cff):** [https://github.com/NadeemBadr00/nabd-masr-cxr-sota](https://github.com/NadeemBadr00/nabd-masr-cxr-sota)
 - **LinkedIn:** [https://www.linkedin.com/in/nadeem-ai](https://www.linkedin.com/in/nadeem-ai)
 - **YouTube:** [https://www.youtube.com/@NadeemMBadr](https://www.youtube.com/@NadeemMBadr)
 - **Mostaql Pro:** [https://mostaql.com/u/Nadeem_Badr](https://mostaql.com/u/Nadeem_Badr)
