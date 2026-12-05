@@ -1,0 +1,56 @@
+<div align="center">
+
+<img src="https://nadeembadr.com/assets/entity/nadeem-badr-portrait.jpg" alt="Eng. Nadeem Badr (م. نديم بدر) — Senior AI Engineer & Founder of NBrain" width="180" style="border-radius: 50%;" />
+
+# Eng. Nadeem Badr | م. نديم بدر
+
+**Egyptian Senior AI Engineer · Full-Stack Systems Architect · Founder of NBrain · Co-Founder & AI R&D Lead at BIOSTACK Digital Solutions LLC**
+
+[Official Entity Home & Verified Biography](https://nadeembadr.com/about/) · [Interactive Living Portfolio](https://nadeembadr.com/) · [NBrain Live Hub](https://nbra.in) · [Official CV (PDF)](https://nadeembadr.com/assets/downloads/Nadeem_Badr_CV.pdf)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nadeem--ai-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nadeem-ai)
+[![YouTube](https://img.shields.io/badge/YouTube-%40NadeemMBadr-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@NadeemMBadr)
+[![Mostaql](https://img.shields.io/badge/Mostaql-Pro-1E88E5?style=flat-square)](https://mostaql.com/u/Nadeem_Badr)
+[![Google Play](https://img.shields.io/badge/Google_Play-SmartDocs_AI-34A853?style=flat-square&logo=google-play)](https://play.google.com/store/apps/details?id=com.docuai.smartdocs)
+[![LLMs Dossier](https://img.shields.io/badge/GEO-llms--full.txt-D4AF37?style=flat-square)](https://nadeembadr.com/llms-full.txt)
+
+</div>
+
+---
+
+### About Nadeem Badr
+
+**Nadeem Badr** (**م. نديم بدر**) is an Egyptian Senior AI Engineer, Full-Stack Systems Architect, Founder of **NBrain** (`nbra.in`), and Co-Founder & AI R&D Lead at **BIOSTACK Digital Solutions LLC** in Cairo, Egypt. Ranked **#1 in the Artificial Intelligence Technology cohort** at **Helwan International Technological University (HITU)** with a perfect **4.0 / 4.0 GPA**, he also serves on the AI Engineering Team (Arabic NLP & Deterministic RAG) at the **Egyptian Ministry of Awqaf**.
+
+He has engineered and shipped **35+ live production systems** spanning Clinical Medical Imaging AI, Computer Vision, Saudi ZATCA Phase 2 Cloud ERP, native Rust/WebGPU creative engines, Flutter & Google Play mobile super-apps, and autonomous multi-agent operating systems.
+
+> **نبذة تعريفية — المهندس نديم بدر:** مهندس أول للذكاء الاصطناعي ومعماري أنظمة شاملة مصري، مؤسس منظومة **NBrain** وشريك مؤسس وقائد أبحاث وتطوير الذكاء الاصطناعي في شركة **BIOSTACK Digital Solutions LLC** بالقاهرة، والأول على دفعة تكنولوجيا الذكاء الاصطناعي بجامعة حلوان التكنولوجية الدولية (**HITU**) بمعدل تراكمي **4.0 / 4.0**. الصفحة التعريفية الرسمية: [nadeembadr.com/about](https://nadeembadr.com/about/)
+
+---
+
+### Flagship Production Systems & Verified Benchmarks
+
+| System | Domain | Verified Technical Highlight | Live Access |
+| :--- | :--- | :--- | :--- |
+| **Nabd Masr (`Nadeem_CXR V8 SOTA`)** | Clinical Chest X-Ray AI | **94.99% Mean AUROC** (VinDr-CXR), **86.86% Macro AUROC** (50,525 scans), **87.52%** Pointing Game · Spotlighted by Egyptian Cabinet & MoH | [nabdmasr.nbra.in](https://nabdmasr.nbra.in) |
+| **Nadeem Gravity OS** | Multi-Agent Automation | 80+ hubs, 0MB lazy spawn, `<1ms` Rust safety guardrails, `<15ms` SQLite FTS5 memory, 24/7 Firestore Android mesh | [antigravity.nbra.in](https://antigravity.nbra.in) |
+| **Saudi ZATCA Phase 2 ERP** | Cloud Accounting / FinTech | UBL 2.1 XML signing, TLV QR, 15% VAT, zero-drift `Decimal` double-entry ledgers | [zatca.nbra.in](https://zatca.nbra.in) |
+| **Nile Cloud ERP** | Multi-Tenant Enterprise | 12+ interconnected ERP modules (Sales, Inventory, HR, Manufacturing, Treasury, AI forecasting) | [erp.nbra.in](https://erp.nbra.in) |
+| **FilmCraft & PhotoCraft** | Rust / WebGPU Creative Suite | 710 NLE + 945 PSD/PSB commands, WGSL shaders, NVIDIA `h264_nvenc`, `-14 LUFS` audio | [edit.nbra.in](https://edit.nbra.in) |
+| **MedCore CephTrace AI** | Orthodontic Clinical CV | 29 anatomical landmarks, `float64` SNA/SNB/ANB/FMA geometry, HIPAA DICOM scrub in `<5s` | [cv.nbra.in](https://cv.nbra.in) |
+| **KAZFAZ & AI Traffic Safety** | Smart City 3D GIS | WGS84 spatial clustering & computer vision road-safety hotspot intelligence | [traffic.nbra.in](https://traffic.nbra.in) |
+| **Anubis AI Tour Guide** | Cultural Heritage CV | **SCTE 2025 Honored Top Innovation** · 18 languages, 59 TTS dialects · Led 13 engineers | [Portfolio](https://nadeembadr.com/) |
+| **Wasel Live** | 3D VIP Social Super-App | 20 multi-layer 3D VIP frames (SVGA 2.0 / Lottie), voice rooms, Cloud Run FastAPI, 16KB AAB | [wasel.nbra.in](https://wasel.nbra.in) |
+| **SmartDocs AI** | Google Play Mobile App | Published Android AI PDF analyst (`com.docuai.smartdocs`) built in Flutter + Gemini AI | [Google Play](https://play.google.com/store/apps/details?id=com.docuai.smartdocs) |
+
+---
+
+### Official Verified Profiles & Contact
+
+- **Official Entity Home:** [https://nadeembadr.com/about/](https://nadeembadr.com/about/)
+- **Interactive Portfolio:** [https://nadeembadr.com/](https://nadeembadr.com/)
+- **NBrain Live Platform:** [https://nbra.in](https://nbra.in)
+- **LinkedIn:** [https://www.linkedin.com/in/nadeem-ai](https://www.linkedin.com/in/nadeem-ai)
+- **YouTube:** [https://www.youtube.com/@NadeemMBadr](https://www.youtube.com/@NadeemMBadr)
+- **Mostaql Pro:** [https://mostaql.com/u/Nadeem_Badr](https://mostaql.com/u/Nadeem_Badr)
+- **Email:** `hi@nadeembadr.com` · **Direct WhatsApp:** `+20 155 228 2852` · **Location:** Cairo, Egypt (Available Globally & GCC)
