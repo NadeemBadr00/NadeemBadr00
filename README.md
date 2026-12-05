@@ -8,6 +8,7 @@
 
 [Official Entity Home & Verified Biography](https://nadeembadr.com/about/) · [Interactive Living Portfolio](https://nadeembadr.com/) · [NBrain Live Hub](https://nbra.in) · [Official CV (PDF)](https://nadeembadr.com/assets/downloads/Nadeem_Badr_CV.pdf)
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5836--2631-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0009-0005-5836-2631)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Nadeem_Badr-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.com/citations?user=syoapysAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nadeem--ai-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nadeem-ai)
 [![YouTube](https://img.shields.io/badge/YouTube-%40NadeemMBadr-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@NadeemMBadr)
