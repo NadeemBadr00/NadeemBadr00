@@ -8,7 +8,8 @@
 
 [Official Entity Home & Verified Biography](https://nadeembadr.com/about/) · [Interactive Living Portfolio](https://nadeembadr.com/) · [NBrain Live Hub](https://nbra.in) · [Official CV (PDF)](https://nadeembadr.com/assets/downloads/Nadeem_Badr_CV.pdf)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861741.svg)](https://doi.org/10.5281/zenodo.24861741)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861741.svg)](https://doi.org/10.5281/zenodo.24861741) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24935523.svg)](https://doi.org/10.5281/zenodo.24935523) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24938375.svg)](https://doi.org/10.5281/zenodo.24938375)
+[![Zenodo Community](https://img.shields.io/badge/CERN_Zenodo-6_NBrain_DOIs-024DAD?style=flat-square)](https://zenodo.org/communities/nbrain) [![NBrain Org](https://img.shields.io/badge/GitHub-NBrain--Studio_130+_Repos-181717?style=flat-square&logo=github)](https://github.com/NBrain-Studio) [![Context7](https://img.shields.io/badge/Context7-Indexed_Docs-10B981?style=flat-square)](https://context7.com/nbrain-studio/nbrain-zatca-tlv)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5836--2631-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0009-0005-5836-2631)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Nadeem_Badr-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.com/citations?user=syoapysAAAAJ)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-nadeemm-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/nadeemm) [![LinkedIn](https://img.shields.io/badge/LinkedIn-nadeem--ai-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nadeem-ai)
