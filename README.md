@@ -23,6 +23,21 @@
 
 ---
 
+<!-- TOP6-FLAGSHIP-PINS -->
+### Pinned Flagship Repositories (Start Here)
+
+| Flagship Repository | Domain & Verified Benchmark | Live Proof / DOI |
+| :--- | :--- | :--- |
+| [**`NadeemBadr00/nabd-masr-cxr-sota`**](https://github.com/NadeemBadr00/nabd-masr-cxr-sota) | **94.99% Mean AUROC** (`VinDr-CXR`) Clinical Chest X-Ray AI (`RAD-DINO 518px` + Platt Calibration) | [CERN DOI `10.5281/zenodo.24861741`](https://doi.org/10.5281/zenodo.24861741) · [`nabdmasr.nbra.in`](https://nabdmasr.nbra.in) |
+| [**`NBrain-Studio/nbrain-zatca-mcp`**](https://github.com/NBrain-Studio/nbrain-zatca-mcp) | Official MCP Registry Server for **Saudi ZATCA Phase 1/2** & **UAE PINT-AE** E-Invoicing | [CERN DOI `10.5281/zenodo.24876434`](https://doi.org/10.5281/zenodo.24876434) · [`zatca.nbra.in`](https://zatca.nbra.in) |
+| [**`NBrain-Studio/nbrain-dicom-scrub`**](https://github.com/NBrain-Studio/nbrain-dicom-scrub) | Zero-Dependency Python **Clinical DICOM Part-10** Header & Private-Tag PHI Auditing Toolkit | [CERN DOI `10.5281/zenodo.24878315`](https://doi.org/10.5281/zenodo.24878315) · [`nbra.in/tools/dicom-anonymizer`](https://nbra.in/tools/dicom-anonymizer) |
+| [**`NBrain-Studio/nbrain-arabic-deterministic-rag`**](https://github.com/NBrain-Studio/nbrain-arabic-deterministic-rag) | Deterministic **Arabic Normalizer, BM25/RRF Retriever** & SHA-256 Citation-Lock Engine | [CERN DOI `10.5281/zenodo.24880630`](https://doi.org/10.5281/zenodo.24880630) |
+| [**`NBrain-Studio/nbrain-clinical-conformal-calibration`**](https://github.com/NBrain-Studio/nbrain-clinical-conformal-calibration) | **Split Conformal Risk Control** & Croissant 1.1 Provenance for Multi-Label Thoracic Radiology AI | [CERN DOI `10.5281/zenodo.24935523`](https://doi.org/10.5281/zenodo.24935523) |
+| [**`NadeemBadr00/Anubis-AI-Tour-Guide`**](https://github.com/NadeemBadr00/Anubis-AI-Tour-Guide) | **SCTE 2025 Honored Top Innovation** — 18-Language, 59-Dialect Monument Computer Vision Guide | [`nadeembadr.com`](https://nadeembadr.com/) |
+<!-- /TOP6-FLAGSHIP-PINS -->
+
+---
+
 ### About Nadeem Badr
 
 **Nadeem Badr** (**م. نديم بدر**) is an Egyptian Senior AI Engineer, Full-Stack Systems Architect, Founder of **NBrain** (`nbra.in`), and Co-Founder & AI R&D Lead at **BIOSTACK Digital Solutions LLC** in Cairo, Egypt. Ranked **#1 in the Artificial Intelligence Technology cohort** at **Helwan International Technological University (HITU)** with a perfect **4.0 / 4.0 GPA**, he also serves on the AI Engineering Team (Arabic NLP & Deterministic RAG) at the **Egyptian Ministry of Awqaf**.
